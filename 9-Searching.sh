@@ -11,3 +11,18 @@ find . -type f -size +5M     # files > 5MB
 find . -mtime +7             # modified > 7 days ago
 find . -name "*.tmp" -delete  # delete .tmp files
 find . -name "*.log" -exec rm {} \; # delete .log files
+
+
+# some useful grep options
+
+# basic search
+grep "pattern" file.txt
+
+# case insensitive
+grep -i "pattern" file.txt
+
+# count matches
+grep -c "pattern" file.txt
+
+# invert match (exclude)
+grep -v "pattern" file.txt
