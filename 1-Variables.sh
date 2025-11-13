@@ -1,5 +1,5 @@
 # no spaces around =
-name="John"
+name="agnibha"
 num=10
 
 # use $ to access variables

@@ -18,6 +18,8 @@ command | tee output.txt # save to file and display
 # pipes
 cat file | grep "text" | wc -l
 
+# use proper field separator for CSV
+IFS=',' read -r col1 col2 col3
 
 # check if file exists
 if [ -f "$file" ]; then
